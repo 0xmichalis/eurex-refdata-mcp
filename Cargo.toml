@@ -2,7 +2,7 @@
 name = "eurex-refdata-mcp"
 version = "0.2.2"
 edition = "2024"
-license = "MIT"
+license-file = "LICENSE"
 description = "Read-only Eurex Reference Data MCP server (options chains, products, expirations)"
 authors = ["Michalis Kargakis <kargakis@protonmail.com>"]
 readme = "README.md"
